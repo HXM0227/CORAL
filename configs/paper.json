@@ -1,0 +1,9 @@
+{
+  "train": ["train_coral", "--steps", "2000", "--seed", "17", "--batch-size", "64", "--cars-per-batch", "8", "--eval-batch-size", "32", "--learning-rate", "0.001", "--b-loss-weight", "1.5"],
+  "accuracy": ["evaluate_coral", "--eval-batch-size", "32"],
+  "extensibility": ["new_tasks", "--batch-size", "32", "--bootstrap-reps", "20000"],
+  "robustness": ["robustness", "--parts", "outages,filtering,stability", "--max-windows-per-vehicle", "48", "--dual-motor-max-windows", "256"],
+  "generalization": ["configuration_and_cold_start", "--parts", "reindexing,configuration,coldstart", "--reindexing-max-vehicles", "0", "--reindexing-reps", "3", "--coldstart-max-vehicles", "0", "--coldstart-hours", "6,24,72,168"],
+  "efficiency": ["serving_engine", "--batch-sizes", "16,32", "--primary-batch", "32", "--windows-per-vehicle", "12", "--sla-taus-ms", "200", "--sla-arrival-rps", "80", "--no-run-l2"],
+  "scalability": ["scalability", "--plans", "P4_coral_width_batch,P3_coral_fifo,P0_specialists", "--batch-sizes", "64", "--windows-per-vehicle", "12", "--period-seconds", "10", "--tau-wait-ms", "50", "--burst-repeats", "3"]
+}

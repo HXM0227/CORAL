@@ -1,0 +1,3 @@
+comparison,batch_size,checked_requests,checked_A,checked_B,checked_C,max_abs_diff_A,max_abs_diff_B,max_abs_diff_C,max_rel_diff_A,max_rel_diff_B,max_rel_diff_C,tolerance,rtol,coverage_exact,c_topk_exact_matches,c_topk_total,c_topk_match_rate,passed
+P2_vs_P1,32,1488,926,1182,889,0.0,0.0,3.0517578125e-05,0.0,0.0,2.3626748770766426e-06,0.0001,1e-05,True,889,889,1.0,True
+P4_vs_P1,32,1488,926,1182,889,1.9073486328125e-06,6.103515625e-05,3.0517578125e-05,1.1882589205924887e-06,7.453800208168104e-07,3.7401914596557617e-06,0.0005,1e-05,True,889,889,1.0,True

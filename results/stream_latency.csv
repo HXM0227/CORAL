@@ -1,0 +1,3 @@
+plan,tau_wait_ms,max_batch,arrival_rate_rps,requests,p99_ms
+P3,200.0,32,80.0,1488,658.4496329791145
+P4,200.0,32,80.0,1488,1064.6250024008118
